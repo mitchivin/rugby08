@@ -4,7 +4,7 @@ Play Rugby 08, the 2007 PC rugby game, in your browser. The original Windows gam
 
 **[Play now at mitchivin.github.io/rugby08](https://mitchivin.github.io/rugby08/)**
 
-![Rugby 08 main menu running in Chrome](assets/main-menu.png)
+![Rugby 08 main menu running in Chrome](assets/main-menu.webp)
 
 ## Features
 
@@ -16,7 +16,7 @@ Play Rugby 08, the 2007 PC rugby game, in your browser. The original Windows gam
 - **Installable app.** Chrome and Edge can install it to the desktop and launch it full screen.
 - **Nothing to install or sign up for.** About 1 GB downloads on first start, and later starts are much faster.
 
-![Rugby 08 match, Scotland against New Zealand, running in Chrome](assets/match.png)
+![Rugby 08 match, Scotland against New Zealand, running in Chrome](assets/match.webp)
 
 ## Controls
 
@@ -89,7 +89,10 @@ This repository contains the project page and the site deployment. The source is
 ## Related
 
 - [DoodleDev](https://github.com/mitchivin/doodledev)
+- [PSP](https://github.com/mitchivin/psp)
+- [Game Boy](https://github.com/mitchivin/game-boy)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
