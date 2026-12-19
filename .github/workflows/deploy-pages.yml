@@ -21,7 +21,7 @@ jobs:
     if: github.repository == 'mitchivin/rugby08'
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           repository: ${{ secrets.SOURCE_REPOSITORY }}
           ssh-key: ${{ secrets.SOURCE_SSH_KEY }}
