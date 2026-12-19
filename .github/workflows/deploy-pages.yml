@@ -59,7 +59,7 @@ jobs:
           PY
           echo "Site checked."
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/rugby08-site
           retention-days: 1
