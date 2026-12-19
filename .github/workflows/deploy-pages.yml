@@ -58,7 +58,7 @@ jobs:
           assert json.loads((root / 'data/manifest.json').read_text())['own'] is False
           PY
           echo "Site checked."
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/rugby08-site
