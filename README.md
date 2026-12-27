@@ -1,6 +1,6 @@
 # Rugby 08 in the browser
 
-Play Rugby 08, the 2007 PC rugby game, in your browser. The original Windows game is recompiled to WebAssembly, with online play for up to four people.
+Play Rugby 08, the 2007 PC rugby game, in your browser, with online play for up to four people.
 
 **[Play now at mitchivin.github.io/rugby08](https://mitchivin.github.io/rugby08/)**
 
@@ -9,7 +9,7 @@ Play Rugby 08, the 2007 PC rugby game, in your browser. The original Windows gam
 ## Features
 
 - **The full game in a browser tab.** Menus, Play Now matches, My Rugby, intro videos, crowd and commentary audio.
-- **No emulator.** The game's own code runs as WebAssembly. There's no Wine, DOSBox or virtual machine.
+- **No emulator.** There's no Wine, DOSBox or virtual machine.
 - **Online multiplayer.** Up to four players in a party, joined by an invite link or a short code, on the same team or against each other.
 - **60 fps.** Frames are paced with `requestAnimationFrame`, and rendering runs on its own thread.
 - **Controller and keyboard.** Xbox-style controllers work from the start screen, and every action has a keyboard key.
