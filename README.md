@@ -95,6 +95,7 @@ This repository contains the project page and the site deployment. The source is
 - [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
+- [Kindle Keyboard](https://github.com/mitchivin/kindle-keyboard)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
