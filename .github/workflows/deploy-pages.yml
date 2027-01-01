@@ -30,7 +30,7 @@ jobs:
             site
             tools/web
           path: source
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       # This log is public, so the checks print nothing about the source.
